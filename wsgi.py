@@ -1,7 +1,8 @@
-from flaskr import create_app
-#from flaskr.routes import socketio
+"""WSGI entry point, e.g. ``gunicorn -w 2 -b 0.0.0.0:8080 wsgi:app``."""
 
-application = create_app()
+from login_sample import create_app
+
+app = create_app()
 
 if __name__ == "__main__":
-    application.run(debug=True)
+    app.run(debug=True)
