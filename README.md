@@ -1,7 +1,7 @@
 # Flask Login Sample
 
 [![CI](https://github.com/francoparodi/flask_login_sample/actions/workflows/ci.yml/badge.svg)](https://github.com/francoparodi/flask_login_sample/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A reference Flask application for session-based authentication and role-based
@@ -49,7 +49,7 @@ tests/               # pytest suite
 
 ## Getting started
 
-Requires Python 3.10 or later.
+Requires Python 3.11 or later.
 
 ```sh
 git clone https://github.com/francoparodi/flask_login_sample.git
